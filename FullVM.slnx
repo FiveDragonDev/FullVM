@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="FullVM.Core/FullVM.Core.csproj" Id="eea19a21-18ca-4a62-b59a-5abdae4b8270" />
+  <Project Path="FullVM.Demo/FullVM.Demo.csproj" />
+  <Project Path="FullVM.Tests/FullVM.Tests.csproj" />
+</Solution>
