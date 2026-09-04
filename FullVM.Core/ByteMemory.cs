@@ -26,7 +26,7 @@ namespace FullVM.Core
             Size = size;
             _ptr = (byte*)NativeMemory.AllocZeroed((nuint)Size);
         }
-        ~ByteMemory() => Dispose(false);
+        ~ByteMemory() => Free();
 
         /// <summary>
         /// Fills the entire buffer with the specified <paramref name="value"/>.
@@ -217,11 +217,11 @@ namespace FullVM.Core
         /// </summary>
         public void Dispose()
         {
-            Dispose(true);
+            Free();
             GC.SuppressFinalize(this);
         }
 
-        private void Dispose(bool _)
+        private void Free()
         {
             if (_ptr == null) return;
 
